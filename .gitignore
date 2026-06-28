@@ -1,0 +1,27 @@
+# Ignoring dependencies
+node_modules/
+
+# Ignoring build output
+dist/
+build/
+.vite/
+
+# Ignoring environment files
+.env
+.env.*
+!.env.example
+
+# Ignoring logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Ignoring local tooling
+.DS_Store
+.idea/
+.vscode/
+
+# Ignoring coverage
+coverage/
