@@ -192,11 +192,22 @@ function HomePage({ onSubscribe, onToast }: { onSubscribe: () => void; onToast: 
         <motion.div animate={{ opacity: 1, y: 0 }} initial={{ opacity: 0, y: 12 }} transition={{ duration: 0.35 }}>
           <p className="text-sm font-semibold uppercase tracking-[0.18em] text-text-muted">Archlab.ai</p>
           <h1 className="mt-5 max-w-4xl text-5xl font-semibold leading-tight text-text">
-            Domine IA, desenvolvimento de software e arquitetura criando projetos reais, com apoio de IA e entregas que viram portfólio.
+            Domine desenvolvimento com IA entregando projetos reais.
           </h1>
-          <p className="mt-5 max-w-2xl text-lg leading-8 text-text-soft">
-            Diagnóstico adaptativo, prática guiada por IA, defesa socrática e projetos de portfólio em um único fluxo, do primeiro clique à entrega final.
-          </p>
+          <div className="mt-6 grid max-w-4xl gap-3 sm:grid-cols-2">
+            <div className="rounded-2xl border bg-surface-soft p-4">
+              <p className="text-sm font-semibold uppercase tracking-[0.16em] text-text-muted">Para dev experiente</p>
+              <p className="mt-3 text-base leading-7 text-text-soft">
+                Aprenda a programar usando IA no ciclo de desenvolvimento e criando projetos reais com entregas que viram portfólio.
+              </p>
+            </div>
+            <div className="rounded-2xl border bg-surface-soft p-4">
+              <p className="text-sm font-semibold uppercase tracking-[0.16em] text-text-muted">Para dev iniciante</p>
+              <p className="mt-3 text-base leading-7 text-text-soft">
+                Domine o desenvolvimento de software com IA e mude a forma como você trabalha, entregando muito mais rápido e com qualidade.
+              </p>
+            </div>
+          </div>
           <div className="mt-8">
             <button
               className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-accent px-5 text-sm font-semibold text-black hover:bg-accent-hover"
