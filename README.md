@@ -51,4 +51,22 @@ All implementation work must follow the approved [design system](./docs/design/d
 
 ## Run
 
-The React app has not been scaffolded yet. Once implemented, this section should contain the single command needed to run the prototype locally.
+Install dependencies once:
+
+```bash
+npm install
+```
+
+Run the prototype locally:
+
+```bash
+npm run dev
+```
+
+If port `5173` is already in use, Vite will pick another free port, such as `5174`.
+
+Build the project for a production check:
+
+```bash
+npm run build
+```

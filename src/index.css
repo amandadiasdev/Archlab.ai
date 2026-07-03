@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 36 12% 5%;
+  --bg-soft: 36 14% 7%;
+  --bg-elevated: 35 15% 10%;
+  --surface: 36 14% 11%;
+  --surface-soft: 34 15% 14%;
+  --surface-raised: 33 16% 17%;
+  --surface-inset: 36 12% 8%;
+  --stroke: 35 100% 95% / 0.08;
+  --stroke-strong: 35 100% 95% / 0.16;
+  --text: 38 44% 94%;
+  --text-soft: 38 26% 80%;
+  --text-muted: 36 14% 61%;
+  --text-faint: 35 10% 42%;
+  --accent: 25 68% 52%;
+  --accent-hover: 25 76% 59%;
+  --accent-strong: 26 87% 66%;
+  --accent-soft: 25 68% 52% / 0.14;
+  --success: 95 31% 55%;
+  --warning: 36 70% 61%;
+  --danger: 7 63% 56%;
+  --info: 226 14% 62%;
+}
+
+.light {
+  --bg: 38 44% 94%;
+  --bg-soft: 36 47% 89%;
+  --bg-elevated: 38 100% 96%;
+  --surface: 0 0% 100%;
+  --surface-soft: 36 47% 91%;
+  --surface-raised: 35 39% 85%;
+  --surface-inset: 35 49% 88%;
+  --stroke: 33 21% 14% / 0.1;
+  --stroke-strong: 33 21% 14% / 0.2;
+  --text: 30 21% 7%;
+  --text-soft: 32 19% 20%;
+  --text-muted: 32 14% 38%;
+  --text-faint: 31 15% 55%;
+  --accent: 23 67% 47%;
+  --accent-hover: 23 68% 43%;
+  --accent-strong: 22 68% 37%;
+  --accent-soft: 23 67% 47% / 0.13;
+}
+
+* {
+  border-color: hsl(var(--stroke));
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: hsl(var(--bg));
+  color: hsl(var(--text));
+  font-family: "Google Sans", "Inter", "Geist", "Satoshi", system-ui, sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid hsl(var(--accent));
+  outline-offset: 2px;
+}
