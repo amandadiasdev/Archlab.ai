@@ -1,12 +1,18 @@
 # Archlab.ai
 
-Archlab.ai is a prototype for an educational platform that forms software professionals who use AI as an engineering tool while proving understanding through evidence, Socratic defense, and real project artifacts.
+![Four steps of the learning path: diagnosis, practice, Socratic defense and evidence profile.](docs/imagens/capa.png)
 
-The first implementation target is a high-fidelity React web prototype focused on the learner experience.
+Archlab.ai is a React prototype of a learning platform for software engineers who work with AI. Learners move forward when they build real artifacts and explain their technical decisions.
 
-## Current Scope
+The interface is in Brazilian Portuguese. All people, courses, prices and numbers in it are fictional.
 
-The prototype is not a production platform yet. It is designed to demonstrate the product experience with simulated data and interactions.
+![Home page with the product overview and the sign-up button.](docs/imagens/home.png)
+
+![Learning tracks, with the progress of each one.](docs/imagens/tracks.png)
+
+## Scope
+
+The prototype shows the learner experience with simulated data and interactions.
 
 Included:
 
@@ -36,37 +42,19 @@ Out of scope for the first prototype:
 - [Design system](./docs/design/design-system.md)
 - [Architecture decisions](./docs/adr/)
 
-## Planned Stack
+## Stack
 
-- Vite
-- React
-- TypeScript
-- Tailwind CSS
-- shadcn/ui
-- Radix Primitives
-- Lucide React
-- Motion
-
-All implementation work must follow the approved [design system](./docs/design/design-system.md). New UI should reuse its tokens, themes, components, motion rules, and visual direction instead of introducing one-off styling.
+React 18, TypeScript, Vite, Tailwind CSS, Radix Primitives, Motion and Lucide icons.
 
 ## Run
 
-Install dependencies once:
+You need Node.js 18 or newer.
 
 ```bash
+git clone https://github.com/amandadiasdev/Archlab.ai.git
+cd Archlab.ai
 npm install
-```
-
-Run the prototype locally:
-
-```bash
 npm run dev
 ```
 
-If port `5173` is already in use, Vite will pick another free port, such as `5174`.
-
-Build the project for a production check:
-
-```bash
-npm run build
-```
+Open the address shown in the terminal, usually `http://localhost:5173`. Run `npm run build` to check the types and create the production build.
